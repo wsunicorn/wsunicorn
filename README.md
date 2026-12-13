@@ -1,14 +1,14 @@
 ### Hi, I'm Lân. I build machine-learning systems that can show their evidence.
 
-I work across the whole path of a model: cleaning and versioning data, training and fine-tuning models, and shipping LLM and RAG applications that point to where every answer comes from. I studied Data Science at the Industrial University of Ho Chi Minh City (GPA 3.61/4.0) and I am currently an AI intern at two companies in Ho Chi Minh City.
+I work across the whole path of a model: cleaning and versioning data, training and fine-tuning models, and shipping LLM and RAG applications that point to where every answer comes from. I study Data Science at the Industrial University of Ho Chi Minh City (engineering program, GPA 3.61/4.0) and completed two AI internships in Ho Chi Minh City from September to December 2026.
 
-**Open to full-time AI/ML Engineer roles from December 2026.**
+**Open to full-time AI/ML Engineer roles from January 2027.**
 [Portfolio](https://wsunicorn.github.io) · [LinkedIn](https://www.linkedin.com/in/wsunicorn/) · nguyenngoclan120904@gmail.com
 
-#### Where I work now
+#### Recent work
 
-- **TMA Solutions, AI Engineer Intern.** I built the retrieval and output-validation layers of an LLM pipeline that drafts structured exercises. Valid drafts rose from 34 of 40 to 40 of 40.
-- **InspireUI, Mobile AI Developer Intern.** I designed and built an AI study app that answers only from the learner's own documents and cites the page. On 157 test questions, 99.5% of its citations were correct.
+- **TMA Solutions, AI Engineer Intern (Sep–Dec 2026).** I built the retrieval and output-validation layers of an LLM pipeline that drafts structured exercises. Valid drafts rose from 34 of 40 to 40 of 40.
+- **InspireUI, Mobile AI Developer Intern (Sep–Dec 2026).** I designed and built an AI study app that answers only from the learner's own documents and cites the page. On 157 test questions, 99.5% of its citations were correct.
 
 #### Selected work
 
@@ -18,12 +18,13 @@ I work across the whole path of a model: cleaning and versioning data, training 
 |---|---|---|
 | [viragops](https://github.com/wsunicorn/viragops) | Question answering over university regulations, where every change to retrieval, prompts or models must pass an automated quality gate | Recall@5 of 0.932; the gate blocked all 9 harmful changes in 16 scenarios, with no false alarms |
 | [AI-Agent-Platform-with-Human-Approval](https://github.com/wsunicorn/AI-Agent-Platform-with-Human-Approval) | A customer-support agent that classifies tickets, drafts replies and calls tools, while a person approves every sensitive action | Three-level action policy (safe, needs approval, blocked), full audit log, unit to end-to-end tests |
+| [Synapse Shield](https://wsunicorn.github.io/projects/synapse-shield/) (MoMo Tech Contest 2026, team lead, private repo) | Checking a suspicious message, screenshot or link and explaining the scam tactics behind it. I built the LLM analysis and owned data and evaluation | On 713 held-out real SMS, run once: 111 of 150 scams caught, 3.7% false alarms, p95 1.87 s |
 
 **NLP and research**
 
 | Project | What it solves | Result |
 |---|---|---|
-| [vihallulens](https://github.com/wsunicorn/vihallulens) | Bachelor's thesis: detecting hallucinations in Vietnamese RAG from the model's own attention | A 2,271-parameter classifier matches fine-tuned PhoBERT-large (macro-F1 0.745 vs 0.749) |
+| [vihallulens](https://github.com/wsunicorn/vihallulens) | Graduation thesis: detecting hallucinations in Vietnamese RAG from the model's own attention | A 2,271-parameter classifier matches fine-tuned PhoBERT-large (macro-F1 0.745 vs 0.749) |
 | [Medical-VQA-Vietnamese](https://github.com/wsunicorn/Medical-VQA-Vietnamese) | Answering questions about medical images in Vietnamese | 0.76 to 0.81 test accuracy; BERTScore F1 of 0.743 on open answers, with ViT + ViT5 fine-tuned by LoRA |
 
 **Computer vision**
@@ -48,9 +49,14 @@ Each project page on the [portfolio](https://wsunicorn.github.io/projects/) expl
 
 #### How I work
 
-- I fix the test set and the pass mark before running an experiment, not after.
-- I report limits and negative results next to the headline numbers.
-- I treat output from a model or a coding agent as a draft: I check it against evidence and tests before I accept it.
+1. **Agree on done.** I read the docs, papers and the real system first, and set the metric and the pass mark before writing code.
+2. **Data first.** Clean, label and version the data, and keep a test set that no tuning touches.
+3. **Build end to end.** Model or retrieval, API, UI, tests and Docker in one repo.
+4. **Test every change.** A fixed question set runs in CI with significance tests; limits and negative results go next to the headline numbers.
+5. **Deploy for real users.** Ship to the cloud through CI/CD so other people can use it, with no API keys inside the app.
+6. **Watch it after launch.** Trace each request, track latency and cost, cap AI spend per user, and retrain when the data drifts.
+
+I treat output from a model or a coding agent as a draft: I check it against evidence and tests before I accept it.
 
 #### Tools
 
