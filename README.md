@@ -18,7 +18,7 @@ I work across the whole path of a model: cleaning and versioning data, training 
 |---|---|---|
 | [viragops](https://github.com/wsunicorn/viragops) | Question answering over university regulations, where every change to retrieval, prompts or models must pass an automated quality gate | Recall@5 of 0.932; the gate blocked all 9 harmful changes in 16 scenarios, with no false alarms |
 | [AI-Agent-Platform-with-Human-Approval](https://github.com/wsunicorn/AI-Agent-Platform-with-Human-Approval) | A customer-support agent that classifies tickets, drafts replies and calls tools, while a person approves every sensitive action | Three-level action policy (safe, needs approval, blocked), full audit log, unit to end-to-end tests |
-| [Synapse Shield](https://wsunicorn.github.io/projects/synapse-shield/) (MoMo Tech Contest 2026, team lead, private repo) | Checking a suspicious message, screenshot or link and explaining the scam tactics behind it. I built the LLM analysis and owned data and evaluation | On 713 held-out real SMS, run once: 111 of 150 scams caught, 3.7% false alarms, p95 1.87 s |
+| [Synapse Shield](https://wsunicorn.github.io/projects/synapse-shield/) (MoMo Tech Contest 2026, team lead, private repo) | Checking a suspicious message, screenshot or link and explaining the scam tactics behind it. I built the LLM analysis, owned data and evaluation, and designed the AWS deployment with a locked-down Lambda relay to Amazon Bedrock | On 713 held-out real SMS, run once: 111 of 150 scams caught, 3.7% false alarms, p95 1.87 s |
 
 **NLP and research**
 
@@ -53,7 +53,7 @@ Each project page on the [portfolio](https://wsunicorn.github.io/projects/) expl
 2. **Data first.** Clean, label and version the data, and keep a test set that no tuning touches.
 3. **Build end to end.** Model or retrieval, API, UI, tests and Docker in one repo.
 4. **Test every change.** A fixed question set runs in CI with significance tests; limits and negative results go next to the headline numbers.
-5. **Deploy for real users.** Ship to the cloud through CI/CD so other people can use it, with no API keys inside the app.
+5. **Deploy for real users.** Ship to the cloud through CI/CD so other people can use it; API keys stay on the server, never in the app.
 6. **Watch it after launch.** Trace each request, track latency and cost, cap AI spend per user, and retrain when the data drifts.
 
 I treat output from a model or a coding agent as a draft: I check it against evidence and tests before I accept it.
